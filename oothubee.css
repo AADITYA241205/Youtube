@@ -1,0 +1,138 @@
+.parent{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.L3{
+    width: 30px;
+    height: 5px;
+    background-color: azure;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+.lines{
+    display: inline-block;
+}
+.tube{
+    background-color: red;
+    width: 100px;
+    height: 35px;
+    display: inline-block;
+    margin-left: 30px;
+}
+.search{
+    background-color: darkgray;
+    width: 600px;
+    height: 40px;
+    display: inline-block;
+    margin-left: 250px;
+    border-radius: 10px;
+}
+.mic{
+    background-color: darkgray;
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    display: inline-block;
+    border-radius: 50%;
+}
+.create{
+    background-color: darkgray;
+    width: 100px;
+    height: 40px;
+    display: inline-block;
+    margin-left: 200px;
+    border-radius: 20px;
+}
+.logo{
+    background-color: darkgray;
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    display: inline-block;
+    border-radius: 50%;
+}
+.types{
+    background-color: darkgrey;
+    width: 70px;
+    height: 30px;
+    display: inline-block;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+.tc{
+    background-color: darkgray;
+    width: 30px;
+    height: 30px;
+    margin-top: 20px;
+    margin-left: 20px;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.vid{
+    background-color: darkgray;
+    width: 350px;
+    height: 250px;
+    
+    margin-left: 10px;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 10px;
+}
+.gpa{
+    width: 250px;
+    height: 800px;
+    display: inline-block;
+    border-radius: 10px;
+    vertical-align: top;
+    margin-top: 10px;
+    border: 2px solid black;
+    
+} 
+ .box{
+    width: 250px;
+    margin-top: 10px;
+    height: 300px;
+    margin-bottom : 10px;
+    border-radius: 10px;
+    vertical-align: top ;
+    border: 2px solid black;
+
+}
+.paa{
+    width: 1150px;
+    height: 1000px;
+    display: inline-block;
+    /* margin-top: 10px; */
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 20px;
+}
+.shorts{
+    background-color: darkgray;
+    width: 220px;
+    height: 400px;
+    
+    margin-left: 5px;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 10px;
+
+}
+.sh{
+    background-color: red;
+    width: 100px;
+    height: 35px;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+.content{
+    background-color: lightgray;
+    height: 60px;
+    width: 240px;
+    margin-top: 10px;
+    margin-left: 5px;
+    border-radius: 10px;
+}
